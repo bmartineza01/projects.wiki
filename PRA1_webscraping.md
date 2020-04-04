@@ -8,8 +8,8 @@ Integrantes Practicas :
 
 Descripción de ficheros: 
 - Codigo fuente:  pra1_webscraping_entregaTotal.py 
-- Ficheros CSVs : pra1_datasetX.csv donde X es la opción que se seleccione. 
-- Ficheros Gráficos : pra1_dataset.jpeg  donde X es la opción seleccionada con el gráfico que da como resultados
+- Ficheros CSVs : pra1_datasetX.csv donde X es la opción que se seleccione en el menu.
+- Ficheros Gráficos : pra1_dataset.jpeg  donde X es la opción seleccionada con el gráfico que da como resultado de la ejecución de esa opción.
 
 Con el fin de probar distintas opciones de juegos de datos y distintos modos de acceso (JSON,API,Beautiful), se ha realizado la practica con un menú (menu_scrapy()) en el que se pueden seleccionar varias opciones : 
  
