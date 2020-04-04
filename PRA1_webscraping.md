@@ -13,18 +13,17 @@ https://datos.alcobendas.org/dataset/2458d605-1fd0-4d16-a1ef-795bc243e152/resour
 
 Se ha elegido la web de datos abiertos de Alcobendas: https://datos.alcobendas.org/  ya que proporciona  los conjuntos de datos expuestos se ofrecen bajo licencias de propiedad abiertas, que permiten su redistribución, reutilización y aprovechamiento con fines comerciales.
 
-Se van a obtener distintos tipos de campos para poder luego crear un fichero .csv con distintos campos como :
-- Temáticas
-- Barrio
-- Nombre del evento
-- Subtemas:
-- FechaInicio
-- HoraInicio
-- FechaFin
-- HoraFin
-- Tipos
-- Perfiles 
-- URL_Ficha 
+Se van a obtener distintos tipos de campos para poder luego crear un fichero pra1_dataset1.csv /pra1_dataset_agenda ( ( es como se publicara en zenodo) con distintos campos como :
+- Temáticas: Se refiere a los distintos tipos de Abonos o categorías que tienen establecidos en Alcobendas:  El público, Abono Alternativo etc..
+- Barrio : Indica el barrio de Alcobendas donde se llevará a cabo el evento programado
+- Nombre del evento: Titulo del evento programado, por ej: Alcobendas en forma, deporte al aire libre
+- Subtemas: Se refiere a una subcategorías que tienen definidas dentro de las temáticas o oferta cultural, por ejemplo si es de Servicios Deportes o  Otros Salud etc.
+- FechaInicio: Dia inicio en el que está programado el evento.
+- HoraInicio : Hora de inicio del evento:  Indica a qué hora exacta comienza el espectáculo o evento en cuestión
+- FechaFin : Día fin en el que está programado el evento.
+- HoraFin : Hora de fin del evento: Indica a qué hora exacta finaliza el espectáculo o evento en cuestión
+- Perfiles : A qué tipo de público va dirigido Si al al público en general, Adolescentes, Infancias etc..
+- URL_Ficha : Un enlace a una página donde se describe el evento , con más detalle u otros campos.
 
  Como segunda opción: Se ha elegido el conjunto de datos de Cursos de la Comunidad de Madrid también acceso open data 
  https://datos.comunidad.madrid/catalogo/dataset/2347cccf-0cb0-439b-9f99-173cc06be9d3/resource/3e318606-c332-458f-ac3e-cf2721f7f710/download/cursos_formacion_profesional_empleo.json
