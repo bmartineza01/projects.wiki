@@ -6,7 +6,12 @@ Integrantes Practicas :
 - Mº Begoña Martinez Arribas
 - Silvia Martín Albarrán
 
-Con el fin de probar distintas opciones de juegos de datos y distintos modos de acceso (JSON,API,Beautiful), se ha realizado la practica con un menú en el que se pueden seleccionar varias opciones : 
+Descripción de ficheros: 
+- Codigo fuente:  pra1_webscraping_entregaTotal.py 
+- Ficheros CSVs : pra1_datasetX.csv donde X es la opción que se seleccione. 
+- Ficheros Gráficos : pra1_dataset.jpeg  donde X es la opción seleccionada con el gráfico que da como resultados
+
+Con el fin de probar distintas opciones de juegos de datos y distintos modos de acceso (JSON,API,Beautiful), se ha realizado la practica con un menú (menu_scrapy()) en el que se pueden seleccionar varias opciones : 
  
 Como primera opción: Se ha elegido el conjunto de datos de Agenda Cultural , accesible a través del siguiente enlace:
 https://datos.alcobendas.org/dataset/2458d605-1fd0-4d16-a1ef-795bc243e152/resource/90836555-54b5-45af-ae67-e7545937f591/download/recurso.json
