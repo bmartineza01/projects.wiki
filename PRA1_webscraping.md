@@ -13,7 +13,7 @@ https://datos.alcobendas.org/dataset/2458d605-1fd0-4d16-a1ef-795bc243e152/resour
 
 Se ha elegido la web de datos abiertos de Alcobendas: https://datos.alcobendas.org/  ya que proporciona  los conjuntos de datos expuestos se ofrecen bajo licencias de propiedad abiertas, que permiten su redistribución, reutilización y aprovechamiento con fines comerciales.
 
-Se van a obtener distintos tipos de campos para poder luego crear un fichero pra1_dataset1.csv /pra1_dataset_agenda ( ( es como se publicara en zenodo) con distintos campos como :
+Se van a obtener distintos tipos de campos para poder luego crear un fichero pra1_dataset1.csv /pra1_dataset_agenda (es como se publicara en zenodo) con distintos campos como :
 - Temáticas: Se refiere a los distintos tipos de Abonos o categorías que tienen establecidos en Alcobendas:  El público, Abono Alternativo etc..
 - Barrio : Indica el barrio de Alcobendas donde se llevará a cabo el evento programado
 - Nombre del evento: Titulo del evento programado, por ej: Alcobendas en forma, deporte al aire libre
